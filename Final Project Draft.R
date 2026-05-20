@@ -1,4 +1,4 @@
-setwd('/Users/paulgascon/Library/Mobile Documents/com~apple~CloudDocs/Applied Statistical Methods for Data Science/Final Project/Dataset')
+#link to dataset: https://www.kaggle.com/datasets/jajidhasan/mental-health/data
 data <- read.csv("Mental Health Dataset.csv", header= TRUE)
 head(data)
 dim(data)
